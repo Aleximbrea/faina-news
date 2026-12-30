@@ -1,0 +1,216 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
+  <channel>
+    <title>Faina News</title>
+    <link>https://aleximbrea.github.io/faina-news/</link>
+    <description>Notiziario satirico: le notizie sono vere, la rete che le racconta no. Dal lunedì al venerdì: poche notizie scelte, un approfondimento e molto allarmismo ingiustificato.</description>
+    <language>it</language>
+    <lastBuildDate>Wed, 30 Dec 2026 12:16:30 +0000</lastBuildDate>
+    <atom:link href="https://aleximbrea.github.io/faina-news/feed.xml" rel="self" type="application/rss+xml" />
+    <itunes:block>yes</itunes:block>
+    <itunes:author>Faina News</itunes:author>
+    <itunes:subtitle>Notizie vere, rete senza vergogna</itunes:subtitle>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <itunes:category text="News">
+      <itunes:category text="Daily News" />
+    </itunes:category>
+    <itunes:image href="https://aleximbrea.github.io/faina-news/cover.jpg" />
+    <image>
+      <url>https://aleximbrea.github.io/faina-news/cover.jpg</url>
+      <title>Faina News</title>
+      <link>https://aleximbrea.github.io/faina-news/</link>
+    </image>
+    <item>
+      <title>Codice rubato a Google, banche in pausa e tarocchi in azienda</title>
+      <description>Il furto di codice di due modelli Gemini 4 a Natale, il verbale di Sigfrido Ranucci, gli studenti di Vienna che bucano Starlink, la sentenza su Truth API di Donald Trump, il decreto ucraino sulla fiducia, i furti crypto nordcoreani con tool AI, l'allarme di Michael Burry, il blocco natalizio delle banche di CSE e quattro notizie leggere tra Silicon Valley, Harry Potter, WhatsApp e Steam.
+
+FONTI
+
+Google conferma il furto del codice di due modelli Gemini 4 nell'attacco hacker di Natale
+- CNBC - Tech &amp; Big Tech Stocks: https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html
+- CyberScoop: https://cyberscoop.com/google-sec-disclosure-gemini-4-carbon-hydrogen-code-theft-breach/
+- The Hacker News: https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html
+- Google Blog - Unauthorized exfiltration from a testing environment: https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/
+- BleepingComputer - Google confirms hackers stole Gemini 4 AI model code in breach: https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/
+
+Ranucci ai pm: «Lavitola mi disse che Salvini aveva incaricato una società per spiarmi». Il ministro querela
+- Il Sole 24 Ore - Italia: https://www.ilsole24ore.com/art/ranucci-lavitola-mi-disse-che-salvini-aveva-incaricato-societa-spiarmi-ministro-querelo-AJsjsA0C
+- ANSA - Prima pagina: https://www.ansa.it/sito/notizie/cronaca/2026/12/29/ranucci-ai-pm-lavitola-mi-disse-che-salvini-mi-faceva-spiare_3b31e046-476c-4df6-b6f4-36cc3978e8ae.html
+- RomaToday: https://www.romatoday.it/cronaca/attentato-ranucci-reputazione.html
+
+Due studenti di Vienna hackerano un'antenna Starlink da remoto e vincono 100.000 dollari da SpaceX
+- The Record: https://therecord.media/starlink-hack-vienna-students
+- HDblog: https://www.hdblog.it/home/articoli/n681557/starlink-hackerato-sicurezza-vulnerabilita/
+- Il Sole 24 Ore - Finanza: https://www.ilsole24ore.com/art/hackerano-un-antenna-starlink-spacex-100mila-dollari-ricompensa-AJmmOhzC
+
+Un giudice USA: Trump viola probabilmente la Costituzione anticipando i post di Truth Social a Wall Street
+- The Guardian - World: https://www.theguardian.com/us-news/2026/dec/29/trump-judge-truth-social-wall-street
+
+Decreto aiuti all'Ucraina approvato dal Cdm: Salvini diserta ma rivendica lo stop a nuove armi fino al voto
+- Il Post - Politica: https://www.ilpost.it/2026/12/29/decreto-ucraina-compromesso-elezioni/
+- Il Sole 24 Ore - Italia: https://www.ilsole24ore.com/art/ucraina-via-libera-nuovo-decreto-aiuti-salvini-c-e-l-impegno-meloni-non-inviare-nuove-armi-entro-fine-legislatura-AJxSBqzC
+- ANSA - Prima pagina: https://www.ansa.it/sito/notizie/politica/2026/12/29/via-libera-del-cdm-al-nuovo-decreto-legge-per-gli-aiuti_d8f5801b-2a6b-4101-b89e-b1634078d6ab.html
+
+La Corea del Nord avrebbe rubato 6,5 miliardi di euro in criptovalute nel 2026 con tool AI statunitensi
+- Punto Informatico: https://www.punto-informatico.it/fintech/criptovalute/corea-nord-finanzia-rubando-criptovalute/
+- Punto Informatico: https://www.punto-informatico.it/facestealer-tool-ai-ingegneria-sociale-rubare-criptovalute/
+
+Michael Burry: «La bolla dell'AI è già scoppiata», nel mirino il finanziamento dei data center
+- Money.it: https://www.money.it/michael-burry-bolla-ai-gia-scoppiata-finanziamento-data-center
+
+Attacco informatico a CSE: cosa sappiamo del blocco di Natale su milioni di conti correnti italiani
+- Cybersecurity360: https://www.cybersecurity360.it/nuove-minacce/attacco-a-cse-che-cosa-si-sa-del-blocco-su-milioni-di-conti-correnti/
+
+Debutto record per la serie HBO su Harry Potter: 46,8 milioni di spettatori nel mondo
+- ANSA - Cultura: https://www.ansa.it/sito/notizie/cultura/tv/2026/12/29/debutto-boom-per-la-serie-hbo-su-harry-potter-lesordio-piu-alto_d0cd978f-40e1-4802-9959-01048318ff18.html
+- BBC - Entertainment: https://www.bbc.co.uk/news/articles/cqvggpd4z5dvo?at_medium=RSS&amp;at_campaign=rss
+
+WhatsApp avvia il rollout della crittografia post-quantistica nelle chat individuali
+- DDay: https://www.dday.it/redazione/60045/su-whatsapp-sta-arrivando-la-crittografia-post-quantistica-come-funziona-e-cosa-protegge
+
+Nella Silicon Valley esplode la moda di tarocchi, astrologi e sensitivi per i manager Big Tech
+- Open: https://www.open.online/2026/12/29/silicon-valley-astrologi-streghe-openai-meta-business-insider/
+
+Oltre 35.000 giochi usciti su Steam nel 2026: il dilemma di Valve contro lo Steam slop
+- PC Gamer: https://www.pcgamer.com/games/over-35-000-games-released-on-steam-this-year-but-most-people-only-played-a-few-where-do-we-go-from-here/</description>
+      <guid isPermaLink="false">dailynews-2026-12-30-morning-20261230-0419</guid>
+      <pubDate>Wed, 30 Dec 2026 03:19:01 +0000</pubDate>
+      <enclosure url="https://aleximbrea.github.io/faina-news/episodes/2026-12-30-morning-20261230-0419.mp3" length="14479821" type="audio/mpeg" />
+      <itunes:duration>00:15:05</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>La Fed nemico numero uno, i server finti e Cicciobello in tribunale</title>
+      <description>Trump dichiara guerra alla Federal Reserve con dati vecchi, Singapore incrimina Megaspeed per i server Nvidia H800 tra false dichiarazioni e repliche finte, e Nexi conferma il furto di quarantaduemila transazioni. Poi i weekend a base di Pringles della difesa europea, i limiti dell'AI secondo DeepMind, il Parmigiano alle prese con i prezzi italiani, un lampo nucleare nelle foto dell'Apollo otto e la strage di cristiani in Mozambico. In chiusura: Cicciobello contro Bimbobello, la musica dell'AI, la crisi dei ristoranti in Corea e i rinnovi di Red Bull.
+
+FONTI
+
+Trump attacca la Federal Reserve: «È il nemico più pericoloso degli Stati Uniti»
+- CNBC - Finance &amp; Markets: https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html
+- CoinDesk: https://www.coindesk.com/markets/2026/12/28/trump-names-america-s-most-dangerous-enemy-and-it-s-the-same-one-early-bitcoiners-fought
+
+Singapore incrimina Megaspeed per il contrabbando di 576 server Nvidia verso la Cina
+- CNBC - Tech &amp; Big Tech Stocks: https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html
+- BBC News - Business: https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&amp;at_campaign=rss
+- Il Post - Tecnologia: https://www.ilpost.it/2026/12/28/singapore-megaspeed-singapore-chip-ndivia/
+- CNBC — Singapore charges former Nvidia customer Megaspeed over $162 million: https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html
+- NPR — Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips: https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips
+- BBC News — Singapore becomes first country to charge Megaspeed in Nvidia chip scandal: https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&amp;at_campaign=rss
+- Il Post — Singapore ha incriminato Megaspeed: https://www.ilpost.it/2026/12/28/singapore-megaspeed-singapore-chip-ndivia/
+- Punto Informatico — Megaspeed: trasferimento illegale di server con chip NVIDIA: https://www.punto-informatico.it/megaspeed-trasferimento-illegale-server-chip-nvidia/
+
+Attacco informatico a Nexi: esposti dati di 42mila transazioni e alcuni codici CVV
+- The Hacker News: https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html
+- DDay: https://www.dday.it/redazione/60023/attacco-a-nexi-rubati-i-dati-delle-carte-di-circa-42-mila-transazioni-e-anche-alcuni-cvv
+- Cybersecurity360: https://www.cybersecurity360.it/nuove-minacce/attacco-informatico-a-nexi-perche-il-furto-dei-cvv-e-rilevante/
+
+I weekend a base di Pringles dove nascono le tecnologie militari europee
+- Defense News: https://www.defensenews.com/global/europe/2026/12/28/inside-the-pringles-fueled-weekend-sprints-feeding-europes-defense-tech/
+
+Parmigiano Reggiano: il problema non sono i dazi di Trump, ma i prezzi fuori portata per gli italiani
+- Dissapore: https://www.dissapore.com/spesa/il-problema-non-e-che-trump-ci-rubi-il-parmigiano-ma-che-gli-italiani-non-possano-piu-permetterselo/
+
+L'AI scopre il lampo di un possibile test nucleare nelle foto dell'Apollo 8 del 1968
+- Money.it: https://www.money.it/l-ai-scopre-un-test-nucleare-in-una-foto-dell-apollo-8-del-1968
+- RaiNews: https://www.rainews.it/video/2026/12/apollo-8-il-lampo-di-un-test-nucleare-nelle-foto-del-1968-lindizio-scoperto-dallia-37a7a768-d4c9-4ade-9d02-793ff23b51dc.html
+- RaiNews: https://www.rainews.it/articoli/2026/12/apollo-8-lia-scopre-dopo-58-anni-il-possibile-lampo-di-un-test-nucleare-2c4df414-fde5-4e6d-92bb-dcdec90afbf2.html
+
+DeepMind: il tuo lavoro è salvo solo perché le AI non sanno ancora collaborare
+- The Decoder: https://the-decoder.com/your-job-is-safe-for-now-only-because-ai-is-still-terrible-at-working-together-deepmind-researchers-say/
+
+Strage jihadista nel nord del Mozambico: decapitati oltre 30 cristiani
+- Il Post - Mondo: https://www.ilpost.it/2026/12/28/mozambico-attacco-persone-cristiane-uccise/
+- ANSA - Prima pagina: https://www.ansa.it/sito/notizie/mondo/2026/12/28/violenze-in-mozambico-decapitati-34-cristiani_a43ba857-b113-483c-a8f4-e901f510a35b.html
+- RaiNews: https://www.rainews.it/video/2026/12/cristiani-strage-africa-appelli-vescovi-mozambico-1de9236a-a0f6-43f6-b6a2-857624a87d26.html
+
+Che musica farà l'intelligenza artificiale: sempre più difficile distinguerla da quella umana
+- Rolling Stone Italia: https://www.rollingstone.it/musica/storie-musica/che-musica-fara-lai/1048298/
+
+Red Bull blinda Pierre Waché e Ben Hodgkinson con rinnovi a lungo termine
+- Motorsport.com - F1: https://it.motorsport.com/f1/news/f1-red-bull-blinda-wache-e-hodgkinson-entrambi-hanno-rinnovato-a-lungo-termine-/10885351/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-F1&amp;utm_term=News&amp;utm_content=it
+- FormulaPassion: https://www.formulapassion.it/f1/f1-news/red-bull-wache-hodgkinson-rinnovi-a-lungo-termine-per-entrambi-horner-ferrari
+
+Il cibo coreano spopola nel mondo ma in Corea chiudono 7mila ristoranti tradizionali
+- Il Post - Cultura: https://www.ilpost.it/2026/12/27/corea-crisi-ristoranti/
+- BBC News - World: https://www.bbc.co.uk/news/articles/ck987736p3v4o?at_medium=RSS&amp;at_campaign=rss
+
+Cicciobello batte Bimbobello in tribunale: ordinato il ritiro dal mercato
+- Open: https://www.open.online/2026/12/28/cicciobello-bimbobello-tribunale-brescia-ritiro-commercio/</description>
+      <guid isPermaLink="false">dailynews-2026-12-29-morning-20261229-0420</guid>
+      <pubDate>Tue, 29 Dec 2026 03:20:41 +0000</pubDate>
+      <enclosure url="https://aleximbrea.github.io/faina-news/episodes/2026-12-29-morning-20261229-0420.mp3" length="15096728" type="audio/mpeg" />
+      <itunes:duration>00:15:43</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Raid su Cuba, fiducia sulla manovra e spie nel desktop</title>
+      <description>La puntata di oggi apre con la fiducia sulla manovra in Senato, il modulo Umber Finch rimosso da Claude Desktop, la stretta sui chip per la Cina e il furto natalizio a Coinbase. Al centro l'approfondimento completo sul raid statunitense contro Cuba, tra prove deboli sui droni e scommesse sospette su Polymarket. Seguono OpenAI e Oracle, il caso di Porto Fluviale a Roma, il balzo del gas e una chiusura leggera tra Google AI Pro, postumi di Capodanno, GTA sei e Cliff Booth.
+
+FONTI
+
+Attacco militare Usa a Cuba: raid sul porto dell'Avana, rottura diplomatica e reazioni globali
+- Il Post - Mondo: https://www.ilpost.it/2026/12/28/trump-stati-uniti-attacco-cuba/
+- BBC News - World: https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&amp;at_campaign=rss
+- Il Post - Mondo: https://www.ilpost.it/2026/12/28/cuba-sorpresa-attacco-usa/
+- Il Post - Cosa vuole Donald Trump da Cuba: https://www.ilpost.it/2026/12/28/obiettivi-trump-attacco-cuba/
+- Il Post - Gli Stati Uniti hanno bombardato Cuba: https://www.ilpost.it/2026/12/28/trump-stati-uniti-attacco-cuba/
+- The Guardian - Trump claims Cuban drones posed a threat to the US: https://www.theguardian.com/world/2026/dec/28/trump-justification-cuba-strike-danger-us-analysis
+- Defense News - Polymarket bets placed before US strikes on Cuba: https://www.defensenews.com/pentagon/2026/12/28/polymarket-bets-placed-before-us-strikes-on-cuba-report-says/
+- Defense News - US used refueling, intelligence, fighter aircraft in Cuba strikes: https://www.defensenews.com/air/2026/12/28/us-used-refueling-intelligence-fighter-aircraft-in-cuba-strikes/
+- Defense News - Pentagon reinforced Guantanamo Bay ahead of US strikes on Cuba: https://www.defensenews.com/newsletters/daily-news-roundup/2026/12/28/pentagon-reinforced-guantanamo-bay-ahead-of-us-strikes-on-cuba/
+- NPR - Will strikes on Cuba pressure the new Congress to reassert its power over war?: https://www.npr.org/2026/12/28/nx-s1-6094055/will-strikes-on-cuba-pressure-the-new-congress-to-reassert-its-power-over-war
+
+Manovra 2027 al Senato: posta la fiducia, cosa cambia dal 1° gennaio tra bonus, tasse e pensioni
+- Il Post - Politica: https://www.ilpost.it/2026/12/27/grafico-legge-bilancio-2027/
+- ANSA - Politica: https://www.ansa.it/sito/notizie/politica/2026/12/28/il-governo-pone-la-fiducia-in-aula-al-senato-sulla-manovra-domani-lok-finale_22e404c6-861f-4a1d-8b16-9a5409e5d103.html
+- ANSA - Prima pagina: https://www.ansa.it/sito/notizie/politica/2026/12/28/ultima-battaglia-in-aula-sulla-manovra.-le-opposizioni-allattacco_51b4b396-9a09-46cf-86ae-0467a1fd9dee.html
+
+Anthropic rimuove il modulo Umber Finch da Claude Desktop dopo le accuse di raccolta dati nascosta
+- BleepingComputer: https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/
+- The Decoder: https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/
+- DDay: https://images.dday.it/mUIRJMVOWeJ0n6_yaOUDDit45mqs2EzLTcZnyaCYsIk/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/60029/fddd3b_Colleghi_davanti_allo_schermo_ciano.png
+
+Coinbase conferma l'attacco di Natale: rubati oltre 80 milioni di dollari in criptovalute
+- The Record: https://therecord.media/coinbase-crypto-theft-cyberattack
+- BleepingComputer: https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/
+
+Prezzo del gas oltre i 66 €/MWh e Borse nervose dopo l'attacco a Cuba: cosa rischiano le bollette
+- ANSA - Economia: https://www.ansa.it/sito/notizie/economia/2026/12/28/il-prezzo-del-gas-conferma-corsa-sopra-i-66-euro-al-megawattora_1dd66680-751e-434b-967d-c94a5c7d36fd.html
+- Money.it: https://www.money.it/petrolio-e-gas-dopo-l-attacco-usa-a-cuba-quanto-rischiano-di-salire-prezzi-e-bollette
+- QuiFinanza: https://quifinanza.it/osservatorio-prezzi/prezzo-gas-attacco-cuba-aumenti-bollette-italia/1029483/
+
+Export di chip AI: Trump non firma la stretta ma lascia passare la legge evocando rischi su Taiwan
+- The Verge: https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act
+- CNBC - Tech &amp; Big Tech Stocks: https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html
+- BBC News - Business: https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&amp;at_campaign=rss
+
+OpenAI manca gli obiettivi di fine anno e brucia 13,5 miliardi: Oracle scivola a Wall Street
+- Money.it: https://www.money.it/oracle-scivola-wall-street-openai-obiettivi-mancati-28-12-2026
+
+Roma trasforma gli immobili occupati in case popolari: il modello di Porto Fluviale
+- The Guardian - Europe: https://www.theguardian.com/society/2026/dec/28/rome-council-squats-affordable-social-housing-porto-fluviale
+
+No, mischiare gli alcolici non peggiora la sbronza
+- Dissapore: https://www.dissapore.com/notizie/no-mischiare-gli-alcolici-non-peggiora-la-sbronza/
+
+Google AI Pro, abbonamenti annullati e rimborsati senza richiesta: segnalazioni anche dall'Italia
+- DDay: https://images.dday.it/5bQK06-nBHQ6h23xVC-aTi7ywSsFByQoPKyfnTxojf4/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/60033/19b28d_gemini_thumb.jpg
+
+Sequenza AI nel nuovo film di Fincher e Tarantino? Netflix corre ai ripari senza commentare
+- HDblog: https://www.hdblog.it/applicazioni/articoli/n681443/netflix-film-cliff-booth-ai-sequenza-modifica/
+- Rolling Stone Italia: https://www.rollingstone.it/cinema-tv/film/cera-una-volta-cliff-booth-e-meno-male-che-ce-ancora/1048581/
+
+GTA 6, i medici chiedono a Rockstar di rimuovere la violenza negli ospedali
+- Punto Informatico: https://www.punto-informatico.it/gta-6-medici-chiedono-rimuovere-violenza-ospedali/</description>
+      <guid isPermaLink="false">dailynews-2026-12-28-evening-20261228-2341</guid>
+      <pubDate>Mon, 28 Dec 2026 22:41:50 +0000</pubDate>
+      <enclosure url="https://aleximbrea.github.io/faina-news/episodes/2026-12-28-evening-20261228-2341.mp3" length="14852640" type="audio/mpeg" />
+      <itunes:duration>00:15:28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+  </channel>
+</rss>
